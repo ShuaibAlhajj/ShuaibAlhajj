@@ -1,22 +1,78 @@
-# 💫 About Me:
-👋 Hi, I’m @ShuaibAlhajj<br>👀 I’m interested in Information Technology,Software Engineering and Trading In Forex Market<br>🌱 I’m currently learning Web Devlopent<br>💞️ I’m looking to collaborate on Web Develobment teams<br>📫 How to reach me shuaibalhajj@gmail.com<br>😄 Pronouns: Shuaib Alhajj<br>⚡ Fun fact: the most successful person in the world probably be you
+<div dir="rtl" lang="ar">
 
+# 💫 نبذة عني
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-# 📊 GitHub Stats:
+👋 مرحبًا، أنا @ShuaibAlhajj
+
+أنا مهتم بتقنية المعلومات، هندسة البرمجيات، والتداول في أسواق الفوركس. حاليًا أتعلم تطوير الويب وأعمل على مشاريع شخصية تعرض مهاراتي في C#, Python، وواجهات الويب.
+
+---
+
+## 💻 التقنيات
+
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
+
+## 📊 إحصاءات GitHub
+
 ![](https://github-readme-stats.vercel.app/api?username=ShuaibALhajj&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=ShuaibALhajj&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShuaibALhajj&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
+## 🏆 ديات الجيت هب
+
 ![](https://github-profile-trophy.vercel.app/?username=ShuaibALhajj&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
+### ✍️ اقتباس عشوائي للمطور
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+---
+
+## ✨ المشاريع المميزة (مقترح لـ Pinned)
+
+- [my-personal-portfolio](https://github.com/ShuaibAlhajj/my-personal-portfolio) — موقع بورتفوليو لعرض المهارات والمشاريع (يحتوي على GitHub Pages).
+- [Smart-Trading-Suite](https://github.com/ShuaibAlhajj/Smart-Trading-Suite) — أدوات وتجارب متعلقة بالتداول.
+- [CoffeeShop](https://github.com/ShuaibAlhajj/CoffeeShop) — مشروع C# للتدريب على معالجة الأحداث.
+- [Simple-Dentist-website](https://github.com/ShuaibAlhajj/Simple-Dentist-website) — موقع لعيادة أسنان (GitHub Pages).
+
+> نصيحة: ثبت 4–6 مستودعات تبرز أفضل أعمالك لتظهر للزوار فورًا.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ShuaibALhajj&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ كيف تجرب مشروعًا محليًا (نموذجي)
+
+1. استنساخ المستودع:
+
+```bash
+ git clone https://github.com/ShuaibAlhajj/REPO_NAME.git
+ cd REPO_NAME
+```
+
+2. اقرأ README الخاص بالمشروع للحصول على متطلبات التشغيل (مثل `npm install` أو `pip install -r requirements.txt` أو تعليمات تشغيل C#).
+
+3. شغّل المشروع محليًا حسب التعليمات أو افتح ملفات HTML مباشرة إن كان موقعًا ثابتًا.
+
+---
+
+## 🤝 المساهمة
+
+أرحب بالمساهمات! إذا رغبت بالمساعدة أو الإبلاغ عن مشكلة:
+- افتح Issue مع وصف واضح وخطوات إعادة الإنتاج.
+- أرسل Pull Request مع شرح التغييرات.
+
+(أنصح بإضافة ملفات `CONTRIBUTING.md`, `ISSUE_TEMPLATE.md`, و `PULL_REQUEST_TEMPLATE.md` إذا رغبت باستقبال مساهمات بشكل منظم.)
+
+---
+
+## 📫 للتواصل
+
+- حساب GitHub: https://github.com/ShuaibAlhajj
+- أضف رابط لينكدإن أو بريد إلكتروني هنا إن رغبت بتسهيل التواصل.
+
+---
+
+## 📄 الترخيص
+
+أنصح بإضافة ملف `LICENSE` (مثلاً MIT) في المستودعات التي تريد السماح بمشاركة الكود بحرية.
+
+</div>
