@@ -15,6 +15,17 @@ I'm also interested in financial markets and trading. I've developed custom trad
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
 
+## Let's connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shuaib-ai">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
+  </a>
+  <a href="mailto:shuaibalhajj@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shuaib" />
+  </a>
+</p>
+
 ## GitHub stats
 
 ![](https://github-readme-stats.vercel.app/api?username=ShuaibALhajj&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
